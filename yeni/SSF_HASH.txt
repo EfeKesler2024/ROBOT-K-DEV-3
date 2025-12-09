@@ -1,0 +1,2 @@
+SSF_HASH placeholder - generate and paste hash if required.
+
